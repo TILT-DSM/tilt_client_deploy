@@ -8,6 +8,7 @@ import { MarketHeatmap } from "@/components/market-heatmap"
 import { AssetComparison } from "@/components/asset-comparison"
 import { TimeRangeSelector } from "@/components/time-range-selector"
 import { AssetSelector } from "@/components/asset-selector"
+import { PWAInstallPrompt } from "@/components/pwa-install-prompt"
 import Image from "next/image"
 import { AssetCard } from "@/components/asset-card"
 import { useRouter } from "next/navigation"
@@ -170,6 +171,9 @@ export default function AssetInsightPlatform() {
           </p>
         </div>
       </footer>
+
+      {/* PWA Install Prompt */}
+      <PWAInstallPrompt />
     </div>
   )
 }
