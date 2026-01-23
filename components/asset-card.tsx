@@ -77,7 +77,7 @@ export function AssetCard({ type, timeRange }: AssetCardProps) {
             const response = await fetchCoinPrice("BTC")
             const change = response.data.open
               ? ((response.data.price - response.data.open) / response.data.open) * 100
-              : -1.66
+              : -2.93
             assetData = {
               price: response.data.price,
               change: change,
@@ -91,7 +91,7 @@ export function AssetCard({ type, timeRange }: AssetCardProps) {
             const response = await fetchGoldPrice()
             const change = response.data.open
               ? ((response.data.price - response.data.open) / response.data.open) * 100
-              : 2.15
+              : 2.1
             assetData = {
               price: response.data.price,
               change: change,

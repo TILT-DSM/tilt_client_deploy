@@ -72,45 +72,6 @@ export default function AssetInsightPlatform() {
           <MarketHeatmap timeRange={timeRange} selectedAssets={selectedAssets} />
         </section>
 
-        {/* Detailed Charts Grid */}
-        <section>
-          <h2 className="text-lg font-semibold mb-4">자산별 상세 분석</h2>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            {selectedAssets.includes("gold") && (
-              <AssetChart
-                title="금 (GOLD)"
-                icon={<DollarSign className="w-5 h-5" />}
-                asset="gold"
-                timeRange={timeRange}
-              />
-            )}
-            {selectedAssets.includes("crypto") && (
-              <AssetChart
-                title="암호화폐 (BTC)"
-                icon={<Bitcoin className="w-5 h-5" />}
-                asset="crypto"
-                timeRange={timeRange}
-              />
-            )}
-            {selectedAssets.includes("forex") && (
-              <AssetChart
-                title="환율 (USD/KRW)"
-                icon={<DollarSign className="w-5 h-5" />}
-                asset="forex"
-                timeRange={timeRange}
-              />
-            )}
-            {selectedAssets.includes("real-estate") && (
-              <AssetChart
-                title="부동산 지수"
-                icon={<Home className="w-5 h-5" />}
-                asset="real-estate"
-                timeRange={timeRange}
-              />
-            )}
-          </div>
-        </section>
-
         {/* AI Insights */}
         <section>
           <Card className="p-6 bg-accent/20 border-accent">
