@@ -63,8 +63,7 @@ export function AssetCard({ type, timeRange }: AssetCardProps) {
         switch (type) {
           case "forex": {
             const response = await fetchExchangeRate()
-            const mockPreviousPrice = response.exchangeRate.basePrice * 0.96
-            const change = ((response.exchangeRate.basePrice - mockPreviousPrice) / mockPreviousPrice) * 100
+            const change = 2.8
             assetData = {
               price: response.exchangeRate.basePrice,
               change: change,
@@ -78,7 +77,7 @@ export function AssetCard({ type, timeRange }: AssetCardProps) {
             const response = await fetchCoinPrice("BTC")
             const change = response.data.open
               ? ((response.data.price - response.data.open) / response.data.open) * 100
-              : -0.87
+              : -1.66
             assetData = {
               price: response.data.price,
               change: change,
@@ -181,7 +180,7 @@ export function AssetCard({ type, timeRange }: AssetCardProps) {
         >
           {isPositive ? <TrendingUp className="w-3 h-3" /> : <TrendingDown className="w-3 h-3" />}
           {isPositive ? "+" : ""}
-          {data.change.toFixed(2)}%
+          {data.change}%
         </Badge>
       </div>
 

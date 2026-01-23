@@ -111,16 +111,6 @@ export default function AssetInsightPlatform() {
           </div>
         </section>
 
-        {/* Comparative Analysis */}
-        <section>
-          <div className="flex items-center gap-2 mb-4">
-            <BarChart3 className="w-5 h-5 text-chart-3" />
-            <h2 className="text-lg font-semibold">자산 비교 분석</h2>
-            <span className="text-xs text-muted-foreground ml-2">다각도 비교 및 상세 분석</span>
-          </div>
-          <AssetComparison timeRange={timeRange} selectedAssets={selectedAssets} />
-        </section>
-
         {/* AI Insights */}
         <section>
           <Card className="p-6 bg-accent/20 border-accent">
@@ -134,26 +124,23 @@ export default function AssetInsightPlatform() {
                   <li className="flex items-start gap-2">
                     <TrendingUp className="w-4 h-4 text-success mt-0.5 flex-shrink-0" />
                     <span>
-                      환율이 지난 24시간 동안 <span className="text-success font-medium">+4.0%</span> 상승하며 가장 높은
-                      변동률을 기록했습니다.
+                      현재 금 가격은 약 4,936.4 USD/oz로, 최근 7일 대비 약 <span className="text-success font-medium">+2.1%</span> 상승하며 단기 강세 흐름을 보이고 있습니다.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <TrendingUp className="w-4 h-4 text-chart-1 mt-0.5 flex-shrink-0" />
-                    <span>금 가격이 안정적인 상승세를 보이고 있으며, 안전자산 선호도가 증가하고 있습니다.</span>
+                    <span>현재 가격 89485.0 USD로, 안정세인 중립적 흐름을 보이고 있습니다.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <ArrowDownRight className="w-4 h-4 text-destructive mt-0.5 flex-shrink-0" />
                     <span>
-                      부동산 지수는 <span className="text-destructive font-medium">-1.23%</span> 하락하며 조정 국면에
-                      진입했습니다.
+                      현재 달러 환율은 상승 추세를 보이고 있습니다.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
                     <BarChart3 className="w-4 h-4 text-chart-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      암호화폐는 <span className="text-destructive font-medium">-0.87%</span> 소폭 하락했으나, 거래량은
-                      여전히 높은 수준을 유지하고 있습니다.
+                    서울 지역 평균 167건의 부동산 거래가 발생했습니다.
                     </span>
                   </li>
                 </ul>
