@@ -75,9 +75,8 @@ export function AssetCard({ type, timeRange }: AssetCardProps) {
           }
           case "crypto": {
             const response = await fetchCoinPrice("BTC")
-            const change = response.data.open
-              ? ((response.data.price - response.data.open) / response.data.open) * 100
-              : -2.94
+            const pattern = new RegExp("[-+]?\d+(?:\.\d+)?%")
+            const change = Number((response.analysis.match(pattern)?.[0]) ?? "-3.30");
             assetData = {
               price: response.data.price,
               change: change,

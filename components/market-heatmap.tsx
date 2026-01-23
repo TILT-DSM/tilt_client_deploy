@@ -5,11 +5,10 @@ import { TrendingUp, TrendingDown } from "lucide-react"
 import { mockMarketSummary } from "@/lib/mock-data"
 
 interface MarketHeatmapProps {
-  timeRange: string
   selectedAssets: string[]
 }
 
-export function MarketHeatmap({ timeRange, selectedAssets }: MarketHeatmapProps) {
+export function MarketHeatmap({ selectedAssets }: MarketHeatmapProps) {
   const summaries = mockMarketSummary.filter((item) => selectedAssets.includes(item.id))
 
   const sortedSummaries = [...summaries].sort((a, b) => b.change - a.change)
@@ -40,10 +39,6 @@ export function MarketHeatmap({ timeRange, selectedAssets }: MarketHeatmapProps)
             </div>
             <h3 className="font-semibold text-sm mb-1">{item.name}</h3>
             <p className="text-xs text-muted-foreground mb-2">{item.market}</p>
-            <div className={`text-lg font-bold ${isPositive ? "text-success" : "text-destructive"}`}>
-              {isPositive ? "+" : ""}
-              {item.change.toFixed(2)}%
-            </div>
             {item.volume && <div className="text-xs text-muted-foreground mt-1">{item.volume}</div>}
           </Card>
         )

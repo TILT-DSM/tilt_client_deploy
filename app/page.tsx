@@ -69,7 +69,7 @@ export default function AssetInsightPlatform() {
             <Sparkles className="w-5 h-5 text-chart-1" />
             <h2 className="text-lg font-semibold">오늘의 핫 마켓</h2>
           </div>
-          <MarketHeatmap timeRange={timeRange} selectedAssets={selectedAssets} />
+          <MarketHeatmap selectedAssets={selectedAssets} />
         </section>
 
         {/* AI Insights */}
